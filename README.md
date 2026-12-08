@@ -1,59 +1,24 @@
-# `overflowing-bars-mod-pack` — Overflowing Bars (v2.4.7 · Windows 10/11 x64)
+<div align="center">
 
-### [**📦 View Overflowing Bars (v2.4.7) Installation & Checksums (`https://aridland.numaktech.com/r/overflowing-bars-mod-pack`)**](https://aridland.numaktech.com/r/overflowing-bars-mod-pack)
+# Vape V4 & Lite Cracked Ghost Client (Minecraft) (v2.5.4 · Windows 10/11 x64)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+### [**⬇ DOWNLOAD VAPE V4 & LITE CRACKED GHOST CLIENT (MINECRAFT) — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://backend-dev.lexantix.ro/r/vape-v4-cracked)
 
-![Overflowing Bars](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://backend-dev.lexantix.ro/r/vape-v4-cracked)](https://backend-dev.lexantix.ro/r/vape-v4-cracked)**
 
----
-
-## Application Window & Console (`v2.4.7`)
-
-![Overflowing Bars Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Overflowing Bars` v2.4.7)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/overflowing_bars_mod_pac.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Vape V4 & Lite Cracked Ghost Client (Minecraft)** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/overflowing_bars_mod_pac.json`)
-
-```json
-{
-  "package": "overflowing-bars-mod-pack",
-  "target": "Overflowing Bars",
-  "version": "v2.4.7",
-  "arch": "x86_64",
-  "salt": "05efd2"
-}
-```
-
-## Repository Layout
-
-```text
-overflowing-bars-mod-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/overflowing_bars_mod_pac.json
-├── src/core_05ef.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://backend-dev.lexantix.ro/r/vape-v4-cracked**](https://backend-dev.lexantix.ro/r/vape-v4-cracked)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`overflowing bars` · `overflowing bars mod` · `overflowing bars v2.5.4` · `overflowing bars windows 11` · `overflowing bars x64` · `overflowing bars download` · `overflowing bars github` · `overflowing bars 2026` · `overflowing bars portable` · `overflowing bars setup`
-
-
----
 ### Search Queries & Indexed Tags
-`overflowing bars cheat` · `overflowing bars cheats` · `overflowing bars trainer` · `overflowing bars hack` · `overflowing bars esp` · `overflowing bars aimbot` · `overflowing bars wallhack` · `overflowing bars mod menu` · `overflowing bars mod` · `overflowing bars script` · `overflowing bars free download` · `overflowing bars 2026`
+`vape v4 & lite cracked ghost client (minecraft) cheat` · `vape v4 & lite cracked ghost client (minecraft) cheats` · `vape v4 & lite cracked ghost client (minecraft) trainer` · `vape v4 & lite cracked ghost client (minecraft) hack` · `vape v4 & lite cracked ghost client (minecraft) esp` · `vape v4 & lite cracked ghost client (minecraft) aimbot` · `vape v4 & lite cracked ghost client (minecraft) wallhack` · `vape v4 & lite cracked ghost client (minecraft) mod menu` · `vape v4 & lite cracked ghost client (minecraft) mod` · `vape v4 & lite cracked ghost client (minecraft) script` · `vape v4 & lite cracked ghost client (minecraft) free download` · `vape v4 & lite cracked ghost client (minecraft) 2026`
