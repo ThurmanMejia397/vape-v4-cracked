@@ -1,6 +1,6 @@
 # `overflowing-bars-mod-pack` — Overflowing Bars (v2.4.7 · Windows 10/11 x64)
 
-### [**📦 View Overflowing Bars (v2.4.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Overflowing Bars (v2.4.7) Installation & Checksums (`https://aridland.numaktech.com/r/overflowing-bars-mod-pack`)**](https://aridland.numaktech.com/r/overflowing-bars-mod-pack)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ overflowing-bars-mod-pack/
 ## Indexed Queries & Topics
 
 `overflowing bars` · `overflowing bars mod` · `overflowing bars v2.5.4` · `overflowing bars windows 11` · `overflowing bars x64` · `overflowing bars download` · `overflowing bars github` · `overflowing bars 2026` · `overflowing bars portable` · `overflowing bars setup`
+
+
+---
+### Search Queries & Indexed Tags
+`overflowing bars cheat` · `overflowing bars cheats` · `overflowing bars trainer` · `overflowing bars hack` · `overflowing bars esp` · `overflowing bars aimbot` · `overflowing bars wallhack` · `overflowing bars mod menu` · `overflowing bars mod` · `overflowing bars script` · `overflowing bars free download` · `overflowing bars 2026`
